@@ -22,8 +22,8 @@ Responsive SaaS pricing section with monthly/yearly billing toggle.
 
 **Monthly**
 
-![Monthly billing](screenshots/preview-monthly.png)
+![Monthly billing](screenshots/monthly.png)
 
 **Yearly**
 
-![Yearly billing](screenshots/preview-yearly.png)
+![Yearly billing](screenshots/yearly.png)
